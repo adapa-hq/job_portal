@@ -1,0 +1,19 @@
+.selection-box {
+  margin-top: 25px;
+}
+
+.candidate-card {
+  background-color: white;
+  padding: 20px;
+  margin-top: 15px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px #cbd8e8;
+}
+
+.candidate-card h3 {
+  color: #315d91;
+}
+
+.candidate-card p {
+  margin: 10px 0;
+}

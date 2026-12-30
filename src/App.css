@@ -1,0 +1,95 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #eef4ff;
+}
+
+.container {
+  max-width: 650px;
+  margin: 40px auto;
+  padding: 25px;
+}
+
+h1 {
+  text-align: center;
+  color: #244c80;
+}
+
+label {
+  display: block;
+  margin-top: 15px;
+  margin-bottom: 7px;
+  font-weight: bold;
+}
+
+select,
+input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #b8c9df;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+.form-box {
+  background-color: white;
+  padding: 25px;
+  margin-top: 25px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px #cbd8e8;
+}
+
+h2 {
+  text-align: center;
+  color: #315d91;
+}
+
+button {
+  width: 100%;
+  padding: 13px;
+  margin-top: 25px;
+  background-color: #315d91;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #24446c;
+}
+/* Candidate Selection */
+.selection-box {
+  margin-top: 25px;
+}
+
+.candidate-card {
+  background-color: white;
+  padding: 20px;
+  margin-top: 15px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px #cbd8e8;
+}
+
+.candidate-card p {
+  color: #315d91;
+  margin: 10px 0;
+}
+
+/* Navigation buttons */
+.navigation {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.navigation button {
+  flex: 1;
+  min-width: 150px;
+}
